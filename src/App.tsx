@@ -31,7 +31,7 @@ export default function App() {
       <button className="menu-toggle" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
       <nav className={menuOpen ? 'nav open' : 'nav'}>{navigation.map(({ label, path }) => <a key={path} className={current.path === path ? 'active' : ''} href={pagePath(path)} onClick={closeMenu}>{label}</a>)}<a className="nav-book" href={pagePath('/contact')} onClick={closeMenu}>Book a session <ArrowRight size={16} /></a></nav>
     </header>
-    <main className={current.path === '/' ? 'site-main home-main' : 'site-main'}>{current.page}</main>
+    <main className={current.path === '/' ? 'site-main home-main' : `site-main page-main page-${current.path.slice(1)}`}>{current.page}</main>
     <footer><a className="footer-brand" href={pagePath('/')}>BENDA LENS <span>PHOTOGRAPHY</span></a><span className="footer-location"><MapPin size={14} /> Bidibidi Zone Two, Yumbe District, West Nile, Northern Uganda</span><a href="tel:+256792379163">0792 379 163</a><span className="copyright">© {new Date().getFullYear()} Benda Lens Photography</span></footer>
   </>
 }

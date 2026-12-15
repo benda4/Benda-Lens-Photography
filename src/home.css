@@ -58,3 +58,76 @@ footer .copyright {
     background-image: linear-gradient(0deg, #e5e5e5 0%, transparent 30%), url('/Benda-Lens-Photography/benda-lens-header.png');
   }
 }
+
+.page-main {
+  color: #fff;
+  box-shadow: 0 0 0 100vmax currentColor;
+  clip-path: inset(0 -100vmax);
+}
+
+.page-services {
+  background: #bd242b;
+  color: #bd242b;
+}
+
+.page-about {
+  background: #df7900;
+  color: #df7900;
+}
+
+.page-contact {
+  background: #0645b8;
+  color: #0645b8;
+}
+
+.page-main .eyebrow,
+.page-main .page-heading h1,
+.page-main .page-heading h1 em,
+.page-main .page-heading > p,
+.page-main .about-story h2,
+.page-main .about-story p,
+.page-main .principle-grid h3,
+.page-main .principle-grid p,
+.page-main .values-strip,
+.page-main .service-description h2,
+.page-main .service-description p,
+.page-main .services-note h2,
+.page-main .services-note p,
+.page-main .contact-card h2,
+.page-main .contact-card > p,
+.page-main .contact-number {
+  color: #fff;
+}
+
+.page-main .about-story h2 em,
+.page-main .section-heading h2 em {
+  color: #fff3b0;
+}
+
+.page-main .page-heading,
+.page-main .principles,
+.page-main .service-detail,
+.page-main .principle-grid article {
+  border-color: #ffffff66;
+}
+
+.page-main .about-photo,
+.page-main .principle-grid article,
+.page-main .values-strip,
+.page-main .service-icon,
+.page-main .services-note,
+.page-main .contact-card {
+  background-color: #ffffff1c;
+}
+
+.page-main .service-icon,
+.page-main .services-note > svg,
+.page-main .contact-card > svg,
+.page-main .service-detail > a {
+  color: #fff;
+}
+
+.page-main .service-detail > a,
+.page-main .contact-card {
+  border-color: #ffffff66;
+}
