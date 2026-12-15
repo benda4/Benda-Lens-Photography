@@ -17,3 +17,23 @@ footer .footer-location svg {
 footer .copyright {
   border-color: #ffffff55;
 }
+
+.home-intro {
+  background: #167a45;
+  border-color: #ffffff55;
+}
+
+.home-intro .eyebrow,
+.home-intro h2,
+.home-intro > p {
+  color: #fff;
+}
+
+.home-intro h2 em {
+  color: #d6f59a;
+}
+
+.home-intro .round-link {
+  color: #fff;
+  border-color: #ffffffaa;
+}
