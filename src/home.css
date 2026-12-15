@@ -1,55 +1,19 @@
-.home-main {
+footer {
   background: #073a94;
   color: #fff;
   box-shadow: 0 0 0 100vmax #073a94;
   clip-path: inset(0 -100vmax);
 }
 
-.home-main .hero {
-  background: #073a94;
-}
-
-.home-main .hero-photo {
-  background-image: linear-gradient(90deg, transparent 73%, #073a94 100%), url('/Benda-Lens-Photography/benda-lens-header.png');
-}
-
-.home-main .hero h1,
-.home-main .hero-lede,
-.home-main .hero-description,
-.home-main .hero-note,
-.home-main .home-intro h2,
-.home-main .home-intro > p,
-.home-main .home-values h3,
-.home-main .home-values p,
-.home-main .home-location {
+footer .footer-brand,
+footer > a:not(.footer-brand) {
   color: #fff;
 }
 
-.home-main .hero h1 em,
-.home-main .home-intro h2 em {
+footer .footer-location svg {
   color: #f5cf54;
 }
 
-.home-main .home-intro {
+footer .copyright {
   border-color: #ffffff55;
-}
-
-.home-main .home-values article {
-  border-color: #ffffff55;
-}
-
-.home-main .home-location {
-  background: #0b4aa8;
-}
-
-.home-main .round-link {
-  color: #fff;
-  border-color: #ffffff88;
-}
-
-.home-main .hero-note svg,
-.home-main .home-values svg,
-.home-main .home-location > svg,
-.home-main .home-location a {
-  color: #f5cf54;
 }
