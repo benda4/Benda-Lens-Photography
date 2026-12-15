@@ -37,3 +37,24 @@ footer .copyright {
   color: #fff;
   border-color: #ffffffaa;
 }
+
+.hero.home-hero {
+  background: #e5e5e5;
+}
+
+.hero.home-hero .hero-photo {
+  background-image: linear-gradient(90deg, transparent 73%, #e5e5e5 100%), url('/Benda-Lens-Photography/benda-lens-header.png');
+}
+
+.home-values article:first-child {
+  background: #f4c2d4;
+  border: 0;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+@media (max-width: 800px) {
+  .hero.home-hero .hero-photo {
+    background-image: linear-gradient(0deg, #e5e5e5 0%, transparent 30%), url('/Benda-Lens-Photography/benda-lens-header.png');
+  }
+}
